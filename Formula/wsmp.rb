@@ -1,25 +1,25 @@
 class Wsmp < Formula
   desc "Command-line relay client for WS Model Proxy."
   homepage "https://github.com/FlyCockpit/ws-model-proxy"
-  version "0.4.3"
+  version "1.0.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v0.4.3/wsmp-aarch64-apple-darwin.tar.xz"
-      sha256 "fd0e0af273778b115fd918205481be0c7246f29d82e21f37e1c4a21b2c70d2ed"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-aarch64-apple-darwin.tar.xz"
+      sha256 "1b35f209431bc2e4305854f8211d93d3fc08d41f38cdec22efd6a0838f2d82bb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v0.4.3/wsmp-x86_64-apple-darwin.tar.xz"
-      sha256 "e6eae9ce97f56f63420550360e4a225e5b263b7c8fe073b222a24b18dd876bff"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-x86_64-apple-darwin.tar.xz"
+      sha256 "1f3e93c29d3342a60ce9d5a40e8cbe0f4f31ab4a6eb2aa6967cdd05fe829dec1"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v0.4.3/wsmp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "20357f7ea2bb53b572442cb1037caf1098e01cc0e476d7b8817f2ffb9db46774"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3db0c9a3210b4e165605c8c24fb681bc589933f7afc4fe032fa47a888d157346"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v0.4.3/wsmp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e3755c571d8f7ed86411ecfc01945145fb598eca081850a8322c9272ac6d25da"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "eb72c13abeb0b3f489bd5e313580496b4f2a232434007be834c74e37aaa4ef84"
     end
   end
   license "MIT"
@@ -27,9 +27,13 @@ class Wsmp < Formula
   BINARY_ALIASES = {
     "aarch64-apple-darwin": {},
     "aarch64-unknown-linux-gnu": {},
+    "aarch64-unknown-linux-musl-dynamic": {},
+    "aarch64-unknown-linux-musl-static": {},
     "x86_64-apple-darwin": {},
     "x86_64-pc-windows-gnu": {},
-    "x86_64-unknown-linux-gnu": {}
+    "x86_64-unknown-linux-gnu": {},
+    "x86_64-unknown-linux-musl-dynamic": {},
+    "x86_64-unknown-linux-musl-static": {}
   }
 
   def target_triple
