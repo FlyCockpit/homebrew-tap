@@ -1,28 +1,28 @@
 class Tunnel < Formula
   desc "Share local ports at preview URLs over one outbound connection"
   homepage "https://github.com/FlyCockpit/tunnel"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.0.0/tunnel-aarch64-apple-darwin.tar.xz"
-      sha256 "fad1fe0135b26145b5ae9b96c71d495b37240f2cc5be5ec19c9b62c35de19690"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.1.0/tunnel-aarch64-apple-darwin.tar.xz"
+      sha256 "0ee257f09170744da2095cafadfd912da05542399a5c331631f567688c13b88b"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.0.0/tunnel-x86_64-apple-darwin.tar.xz"
-      sha256 "58686a913d8a4a699dbb082e58ce601fa24aa9c83780a0529f7fd2c1254201e7"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.1.0/tunnel-x86_64-apple-darwin.tar.xz"
+      sha256 "7d5b2981baa38fd0757b09b864ef8a30a2c626e5a90907e1cf6cd34287700dca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.0.0/tunnel-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "d7ec30cdae38c94fe1871cc536c4ca700dac7ca210721ae3fdeac60427211328"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.1.0/tunnel-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "7e57c984e49645f22e8d265067e4df8645ca2938d33dcfa9d62af8fd4f0cd49f"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.0.0/tunnel-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "c6a956958fffb0fb65ce0e596b2135a24ef8033c170c4b1618d1964775a2947d"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.1.0/tunnel-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "f359a59321dd708f2dc0c8c057a4ad5b1c2de4e3fbc68ce1917e3b5a43e166f6"
     end
   end
 
@@ -30,10 +30,20 @@ class Tunnel < Formula
     bin.install "tunnel"
   end
 
+  service do
+    name macos: "homebrew.mxcl.tunnel", linux: "homebrew.tunnel" # what the client looks for
+    run [opt_bin/"tunnel", "service", "run"]
+    keep_alive successful_exit: false
+    environment_variables TUNNEL_SERVICE_FATAL_OK: "1"
+    log_path var/"log/tunnel.log"
+    error_log_path var/"log/tunnel.err.log"
+  end
+
   def caveats
     <<~EOS
       Sign this machine in to your server (you approve it in the browser):
         tunnel login https://<your tunnel server>
+      For automatic share restoration, choose tunnel service install or brew services start tunnel; use only one.
     EOS
   end
 
