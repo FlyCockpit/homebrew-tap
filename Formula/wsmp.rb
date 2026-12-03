@@ -1,25 +1,25 @@
 class Wsmp < Formula
   desc "Command-line relay client for WS Model Proxy."
   homepage "https://github.com/FlyCockpit/ws-model-proxy"
-  version "1.0.0"
+  version "1.0.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-aarch64-apple-darwin.tar.xz"
-      sha256 "1b35f209431bc2e4305854f8211d93d3fc08d41f38cdec22efd6a0838f2d82bb"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.1/wsmp-aarch64-apple-darwin.tar.xz"
+      sha256 "2addc2c8741b3e1949aacc29378c32d3fd5f93432363ba006bc71ba0c036803d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-x86_64-apple-darwin.tar.xz"
-      sha256 "1f3e93c29d3342a60ce9d5a40e8cbe0f4f31ab4a6eb2aa6967cdd05fe829dec1"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.1/wsmp-x86_64-apple-darwin.tar.xz"
+      sha256 "57f4a746af0ccdca55f342743ef4f7ae93eef76a19cba3126d672b1b1e35992a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3db0c9a3210b4e165605c8c24fb681bc589933f7afc4fe032fa47a888d157346"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.1/wsmp-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "98e38dd09515fc7e45a783533efccc200745d87463673c86d678f62e208f336d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.0/wsmp-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "eb72c13abeb0b3f489bd5e313580496b4f2a232434007be834c74e37aaa4ef84"
+      url "https://github.com/FlyCockpit/ws-model-proxy/releases/download/v1.0.1/wsmp-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0ffdd6c051473df3f3cbe484f8a18203d346e99923e8f15ccad819be50edd7ec"
     end
   end
   license "MIT"
