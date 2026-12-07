@@ -1,28 +1,28 @@
 class Skywrite < Formula
   desc "Agent-friendly media understanding, synchronization, and editing CLI"
   homepage "https://github.com/FlyCockpit/skywrite"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.0.0/skywrite-1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6840a93e06b9c7ce055c38410b5f8d10389f12cb93758a2ac3a1ea10802403a3"
+      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.1.0/skywrite-1.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e752497345a5933e4240033f68ade379a06e49e9ee10f5e93c5ae8c989b9da1a"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.0.0/skywrite-1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e79fcc5b01ce7f689c4ea6c25a84527e8dbb3f4ea20fde073fe58bb6e076f1dd"
+      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.1.0/skywrite-1.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "039beacc5915c86aec0daf960cc768fe25b2e30fdc2335e9d4f2527ff7f60154"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.0.0/skywrite-1.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "694458999cd446625ef719512918701bca5612f29af9ba40703a8913caeece5c"
+      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.1.0/skywrite-1.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e4f65b5a55747b450fde6f70a6d78db5dce656bf81f0652461f76739c0ab261b"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.0.0/skywrite-1.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "303db2b8827bb36cb740c63118870724e83f235d40aa6d32856c70134514103f"
+      url "https://github.com/FlyCockpit/skywrite/releases/download/v1.1.0/skywrite-1.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0aa045f0bedd4b837f924d5df86a1f789857cb20b441a44914fe4c2ae74db867"
     end
   end
 
