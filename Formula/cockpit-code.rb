@@ -1,28 +1,28 @@
 class CockpitCode < Formula
   desc "Terminal coding agent with TUI, headless mode, and ACP server"
   homepage "https://github.com/FlyCockpit/cockpit-code"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.0.0/cockpit-code-1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "456493390157b1eec9421096fda8ec488cbc34cdf286c6a4c637239808719a2c"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.0/cockpit-code-1.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "074db14c93d62540a567aad1270ac8a4ea52cfff7e45a32dc006ea9bff6e920e"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.0.0/cockpit-code-1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f8374c805db1e20490fb8d20f0ffdad80945ef4c15c14c0aba3e7b7934e574f7"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.0/cockpit-code-1.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0d91b676c8faaa3a930d580c46a0cd3effe34fbe1b3f0b72271874f487df24ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.0.0/cockpit-code-1.0.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "fe5dc1c5bd340afc3df2450547cb248361b9c15a297983aa820122dd175b7379"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.0/cockpit-code-1.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2d6d43b5b18c37df54a24ece6d0b907943d6b237db775756413fae4b1c1dfe4d"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.0.0/cockpit-code-1.0.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "58430f5aaf160c4edcbf96972a68f70dc659b1c243c60db498debf64caf368d1"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.0/cockpit-code-1.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ce7505640fc6373810536221f02fb3669f50eea714be1f1e348ede65ff1844a"
     end
   end
 
