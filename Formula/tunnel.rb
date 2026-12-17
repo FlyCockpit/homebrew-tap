@@ -1,28 +1,28 @@
 class Tunnel < Formula
   desc "Share local ports at preview URLs over one outbound connection"
   homepage "https://github.com/FlyCockpit/tunnel"
-  version "1.2.0"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.2.0/tunnel-aarch64-apple-darwin.tar.xz"
-      sha256 "9c543c4657b18e83213859b89ba09d75c35002aac5f8251f248d07d92ee4ae2d"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.3.0/tunnel-aarch64-apple-darwin.tar.xz"
+      sha256 "e77775a7e1837617f5e94472659530f912aaa44eb0a1f364eff1d4b6b3d70e9e"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.2.0/tunnel-x86_64-apple-darwin.tar.xz"
-      sha256 "c0cb3dab45d377f207b23b93de67089ada781441c83e3d4ea87187f978250bbe"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.3.0/tunnel-x86_64-apple-darwin.tar.xz"
+      sha256 "fa9d6e6f17918762280c470912987a269a5153d7d811145d28c56b385ee8480b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.2.0/tunnel-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ee762181302844020a82a0638dcabd3f9e483a3b2d2a7b2e0054cfe584095be2"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.3.0/tunnel-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "44a89fba814b3e3293b29c2728eb6a88057b775db4031fd3faa11ac7c655eedf"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.2.0/tunnel-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d527ca953e4bea8d921cd06a805dda493264ef5e3eb6a38623a801d7e06c4992"
+      url "https://github.com/FlyCockpit/tunnel/releases/download/v1.3.0/tunnel-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "10fd5c8b69e2c1afc005a227d011139a30006b60599ec59bdc16d8ea58adcc74"
     end
   end
 
