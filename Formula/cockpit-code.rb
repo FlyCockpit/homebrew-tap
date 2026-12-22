@@ -1,28 +1,28 @@
 class CockpitCode < Formula
   desc "Terminal coding agent with TUI, headless mode, and ACP server"
   homepage "https://github.com/FlyCockpit/cockpit-code"
-  version "1.1.1"
+  version "1.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.1/cockpit-code-1.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "84b4e9969a57f85bed2aaabf74013a1a572bff6536657d448e85b9b42dec0332"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "b1c035addcdd9cf71ce76313b0b55a0aead4ac864bf73ee91e00888af4c4aeec"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.1/cockpit-code-1.1.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5a73e15742646684ee1ad400c14ab2520f3b46588a7c245299a8f2603c855820"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "1840b3577e58c84d2678b00e7465fafa4ef3e66f9d4d5a45cde37ef42dd0f9d0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.1/cockpit-code-1.1.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c8391f28153460acac471da6d6ce32036e9ae383f3235d25651236de74587584"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "22ce0edd33d4a600da648255a28929550307e3a942aa8fd6ba17e8099c26dfc0"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.1/cockpit-code-1.1.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3a770623112ec47c9992092a74370dd25abfbb7a044de30b7d37547cfd632730"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "61d6870db042279f246c2646c57413b4e366552635e724c10ab831effb3847f8"
     end
   end
 
