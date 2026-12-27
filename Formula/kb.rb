@@ -1,28 +1,28 @@
 class Kb < Formula
   desc "Knowledge-base CLI and local MCP server"
   homepage "https://github.com/FlyCockpit/knowledge-base"
-  version "1.1.4"
+  version "1.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.1.4/kb-aarch64-apple-darwin.tar.xz"
-      sha256 "5c4c0f79f6a4710db34b3c38eed759194878d1eb6a4d8d713c52853950fa6fa7"
+      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.2.0/kb-aarch64-apple-darwin.tar.xz"
+      sha256 "090d3d50050bf01ec8d99bb9a3f9ddcbd30e522f4f2974cd51da91c1f3554b65"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.1.4/kb-x86_64-apple-darwin.tar.xz"
-      sha256 "063f55c118c9ddb5f19ead0d1f42c5c050b7dd238bc6b0a2bfb60a475d822fa2"
+      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.2.0/kb-x86_64-apple-darwin.tar.xz"
+      sha256 "885c6f49bbb3d55a9108e7adc0b0b0bf3e013b2ba4992709aa3ce1b78c1d463d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.1.4/kb-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ef314d8d42ca479f69cb9e9913fcfe63e36c2ca7db1d8ce6505f38c589e0aadc"
+      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.2.0/kb-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "f1631c676f23645c520eac0f6d9fd080b6a02893469310f1d93461a313ef386b"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.1.4/kb-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "f26e86e7987ac12377b72c67a53ab7107c3cbbae12a108eacfea0a1ca5eca158"
+      url "https://github.com/FlyCockpit/knowledge-base/releases/download/v1.2.0/kb-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "11e4539dd14e619608662f6a0041719620240eebc06c03a625777a8f7ccfbd24"
     end
   end
 
