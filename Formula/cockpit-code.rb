@@ -1,28 +1,28 @@
 class CockpitCode < Formula
   desc "Terminal coding agent with TUI, headless mode, and ACP server"
   homepage "https://github.com/FlyCockpit/cockpit-code"
-  version "1.1.3"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "b1c035addcdd9cf71ce76313b0b55a0aead4ac864bf73ee91e00888af4c4aeec"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.2.0/cockpit-code-1.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "26ddc2c7846c761017a7daaebcc375a4759c3263529b8d1a3cfe5c786c268b4c"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "1840b3577e58c84d2678b00e7465fafa4ef3e66f9d4d5a45cde37ef42dd0f9d0"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.2.0/cockpit-code-1.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2720894e328c98180b4493ed3758466270f3907a110662da6f88bb92a8f43b11"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "22ce0edd33d4a600da648255a28929550307e3a942aa8fd6ba17e8099c26dfc0"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.2.0/cockpit-code-1.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "8e11da9d5427d9004a036e53684089a64a3f8d62bf96238d3c8b342444ea0f03"
     end
     on_intel do
-      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.1.3/cockpit-code-1.1.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "61d6870db042279f246c2646c57413b4e366552635e724c10ab831effb3847f8"
+      url "https://github.com/FlyCockpit/cockpit-code/releases/download/v1.2.0/cockpit-code-1.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c1ad8131ca3292ffd6e5be49e9eda815d283c99d10f19699bbf725794c0092fd"
     end
   end
 
